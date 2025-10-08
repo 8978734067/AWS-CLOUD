@@ -1,0 +1,31 @@
+# sample.yaml
+
+name: Hareesh
+age: 22
+email: hareesh@example.com
+
+skills:
+  - Python
+  - AWS
+  - DevOps
+  - SQL
+
+education:
+  degree: Bachelor of Technology
+  branch: Computer Science
+  university: JNTU Hyderabad
+  year_of_passing: 2024
+
+experience:
+  - company: Codec Technologies
+    role: Cybersecurity Intern
+    duration: 3 months
+    projects:
+      - Vulnerability Assessment
+      - Firewall Configuration
+      - Threat Detection
+
+hobbies:
+  - Reading
+  - Gaming
+  - Traveling
